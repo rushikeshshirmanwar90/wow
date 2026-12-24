@@ -1,0 +1,124 @@
+{
+  "privacy": {
+    "title": "Privacy policy",
+    "sections": [
+      {
+        "heading": "What we collect",
+        "paragraphs": [
+          "We collect your name, email address, phone number, college, chosen domain and duration, and your application answers.",
+          "We ask for this information when you apply."
+        ]
+      },
+      {
+        "heading": "Why we use your information",
+        "paragraphs": [
+          "We use your information to review your application and run the programme.",
+          "The student pays a fee to take part in the programme."
+        ]
+      },
+      {
+        "heading": "How we share your information",
+        "paragraphs": [
+          "We share your information only with services needed to run the programme.",
+          "We never sell your information."
+        ]
+      },
+      {
+        "heading": "How we keep and delete your information",
+        "paragraphs": [
+          "We keep your information only as long as needed to run the programme and keep records.",
+          "We delete it when it is no longer needed."
+        ]
+      },
+      {
+        "heading": "Your choices",
+        "paragraphs": [
+          "You can ask us what information we hold about you.",
+          "You can ask us to correct it or delete it where we can.",
+          "You can contact us using the details on our contact page."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "title": "Terms and conditions",
+    "sections": [
+      {
+        "heading": "The programme",
+        "paragraphs": [
+          "This is a paid, online educational programme.",
+          "It is not employment.",
+          "The student pays a fee to take part."
+        ]
+      },
+      {
+        "heading": "Fees",
+        "paragraphs": [
+          "The fee is a one-time payment.",
+          "The fee is Rs 299 for 2 months, Rs 599 for 4 months, or Rs 899 for 6 months.",
+          "The fee is paid after WOW reviews your application and sends an offer."
+        ]
+      },
+      {
+        "heading": "Your work must be your own",
+        "paragraphs": [
+          "The work you submit must be your own.",
+          "Do not copy someone else's work or present it as your own."
+        ]
+      },
+      {
+        "heading": "Certificates only for completed work",
+        "paragraphs": [
+          "A certificate is issued only for completed work.",
+          "You receive a certificate only after you have completed the work."
+        ]
+      },
+      {
+        "heading": "No job promise",
+        "paragraphs": [
+          "This programme is educational.",
+          "There is no job promise."
+        ]
+      },
+      {
+        "heading": "Conduct",
+        "paragraphs": [
+          "Be respectful and follow the programme rules.",
+          "Do not misuse the programme or interfere with other participants."
+        ]
+      }
+    ]
+  },
+  "refunds": {
+    "title": "Refund policy",
+    "sections": [
+      {
+        "heading": "Before your start date",
+        "paragraphs": [
+          "You can ask for a full refund before your start date.",
+          "You must make the request before the programme starts."
+        ]
+      },
+      {
+        "heading": "After your start date",
+        "paragraphs": [
+          "The fee is not refundable once the programme has started."
+        ]
+      },
+      {
+        "heading": "If WOW cancels",
+        "paragraphs": [
+          "If WOW cancels the programme, you get a full refund.",
+          "This applies whether the cancellation happens before or after your start date."
+        ]
+      },
+      {
+        "heading": "How to ask",
+        "paragraphs": [
+          "To ask for a refund of your fee, contact us using the details on our contact page.",
+          "We will review your request and handle it."
+        ]
+      }
+    ]
+  }
+}

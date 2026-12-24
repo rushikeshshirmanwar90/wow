@@ -1,0 +1,279 @@
+{
+  "domains": [
+    {
+      "slug": "web-development",
+      "name": "Web development",
+      "tagline": "Build sites that load fast and work on any phone",
+      "summary": "You start with a single hand-written page and end with a site that other people use. Everything you make goes online.",
+      "goodFit": "It suits you if you like building things you can open and use.",
+      "skills": [
+        "HTML structure",
+        "CSS layout",
+        "JavaScript",
+        "Forms and validation",
+        "Testing and publishing"
+      ],
+      "tools": [
+        "Visual Studio Code",
+        "Chrome DevTools",
+        "Git",
+        "CodePen"
+      ],
+      "projects": [
+        {
+          "title": "Your own page, live",
+          "brief": "Write a one-page site about yourself by hand and publish it on GitHub Pages."
+        },
+        {
+          "title": "A shop near you",
+          "brief": "Choose a real shop in your area with no website and build it a page with timings, a map and a call button."
+        },
+        {
+          "title": "Train times that fit a phone",
+          "brief": "Turn one crowded railway timetable into a table people can read and filter on a small screen."
+        },
+        {
+          "title": "A form that forgives",
+          "brief": "Build a college event sign-up form that catches mistakes and explains how to fix them."
+        },
+        {
+          "title": "Make it faster",
+          "brief": "Take an earlier project, measure it with Lighthouse, fix the slow parts and report before and after."
+        },
+        {
+          "title": "Capstone: a site someone uses",
+          "brief": "Plan, build and publish a multi-page site for a club, shop or cause you know, then fix what three users struggle with."
+        }
+      ]
+    },
+    {
+      "slug": "data-analytics",
+      "name": "Data analytics",
+      "tagline": "Find what the numbers say, and what they do not",
+      "summary": "You work with public records and data you collect yourself. Every project ends with something you can explain to a person who dislikes numbers.",
+      "goodFit": "It suits you if you like asking questions and checking the answers.",
+      "skills": [
+        "Cleaning data",
+        "Spreadsheet formulas",
+        "Charts",
+        "Basic statistics",
+        "Writing findings"
+      ],
+      "tools": [
+        "Google Sheets",
+        "OpenRefine",
+        "Tableau Public"
+      ],
+      "projects": [
+        {
+          "title": "Clean a messy sheet",
+          "brief": "Take a raw public dataset from data.gov.in, fix its errors and keep a log of every change."
+        },
+        {
+          "title": "Two weeks of money",
+          "brief": "Track your own spending for two weeks and show where it goes in one honest chart."
+        },
+        {
+          "title": "Where the rain falls",
+          "brief": "Use public rainfall records to compare three regions and explain the differences in one page."
+        },
+        {
+          "title": "Ask fifty people",
+          "brief": "Design a short survey, collect real answers from your college and report what you can and cannot conclude."
+        },
+        {
+          "title": "One chart, done properly",
+          "brief": "Pick a misleading chart from the news, find its source data and redraw it fairly."
+        },
+        {
+          "title": "Capstone: answer a public question",
+          "brief": "Choose a question about your city, find open data, build a dashboard and present your answer with its limits."
+        }
+      ]
+    },
+    {
+      "slug": "python-programming",
+      "name": "Python programming",
+      "tagline": "Write small programs that save real time",
+      "summary": "You write short programs for everyday problems on your own computer. By the end you can test, document and share a tool.",
+      "goodFit": "It suits you if repeated tasks annoy you and you enjoy puzzles.",
+      "skills": [
+        "Python basics",
+        "Files and folders",
+        "Reading CSV and JSON",
+        "Using web APIs",
+        "Testing"
+      ],
+      "tools": [
+        "Visual Studio Code",
+        "Python.org",
+        "Jupyter Notebook",
+        "Git"
+      ],
+      "projects": [
+        {
+          "title": "Tidy the downloads folder",
+          "brief": "Write a script that sorts files into folders by type, with a preview before it moves anything."
+        },
+        {
+          "title": "Marks to report",
+          "brief": "Read a CSV of marks and write a clear summary for each student, using sample names."
+        },
+        {
+          "title": "Weather on the command line",
+          "brief": "Call a free weather API and print tomorrow's forecast for any Indian city."
+        },
+        {
+          "title": "Find the duplicates",
+          "brief": "Build a tool that finds identical files by content, not by name, and lists the space they waste."
+        },
+        {
+          "title": "Write the tests",
+          "brief": "Add automatic tests to an earlier project and fix at least two bugs they reveal."
+        },
+        {
+          "title": "Capstone: a tool you will keep",
+          "brief": "Build, test and document a program that solves a repeated task for you or someone you know."
+        }
+      ]
+    },
+    {
+      "slug": "ui-ux-design",
+      "name": "UI/UX design",
+      "tagline": "Watch people get stuck, then fix it",
+      "summary": "You watch real people, sketch, build prototypes and test them. You finish with a case study that shows how you think.",
+      "goodFit": "It suits you if you notice when a screen or a form is confusing.",
+      "skills": [
+        "User interviews",
+        "Wireframes",
+        "Layout and type",
+        "Prototyping in Figma",
+        "Usability testing"
+      ],
+      "tools": [
+        "Figma",
+        "Pen and paper",
+        "Canva",
+        "Google Fonts"
+      ],
+      "projects": [
+        {
+          "title": "Watch one person",
+          "brief": "Watch someone recharge a phone or book a ticket and write down every place they hesitate."
+        },
+        {
+          "title": "Redraw one screen",
+          "brief": "Redesign the most confusing screen you saw and explain each change in a sentence."
+        },
+        {
+          "title": "Type and spacing only",
+          "brief": "Design a hostel notice board screen using one typeface, one colour and good spacing."
+        },
+        {
+          "title": "From sketch to prototype",
+          "brief": "Turn a paper sketch of a library booking flow into a clickable Figma prototype."
+        },
+        {
+          "title": "Test it with three people",
+          "brief": "Run a short usability test on your prototype, then fix the two biggest problems."
+        },
+        {
+          "title": "Capstone: one problem, start to finish",
+          "brief": "Research, design, prototype and test a small app for people you can meet, and present it as a case study."
+        }
+      ]
+    },
+    {
+      "slug": "digital-marketing",
+      "name": "Digital marketing",
+      "tagline": "Help the right people find something useful",
+      "summary": "You study real audiences and write for them. You learn to say what a result does and does not prove.",
+      "goodFit": "It suits you if you like writing, people and seeing what works.",
+      "skills": [
+        "Audience research",
+        "Search basics",
+        "Writing for social media",
+        "Email",
+        "Reading results"
+      ],
+      "tools": [
+        "Google Docs",
+        "Canva",
+        "Mailchimp",
+        "Google Analytics"
+      ],
+      "projects": [
+        {
+          "title": "Know who you are talking to",
+          "brief": "Interview three customers of a small local business and write a one-page audience profile."
+        },
+        {
+          "title": "Fix a listing",
+          "brief": "Review a local shop's public listing and write better text, categories and photo suggestions."
+        },
+        {
+          "title": "Two weeks of posts",
+          "brief": "Plan and write ten posts for a college club, with a reason for each one."
+        },
+        {
+          "title": "What people search for",
+          "brief": "Use Google Trends to find what people ask about a topic, then outline a page that answers it."
+        },
+        {
+          "title": "One email, two subject lines",
+          "brief": "Write a newsletter with two subject lines and explain how you would test which works better."
+        },
+        {
+          "title": "Capstone: a small campaign",
+          "brief": "Plan a campaign for a real club, shop or cause you know, with a goal, content, budget and a way to measure it."
+        }
+      ]
+    },
+    {
+      "slug": "content-writing",
+      "name": "Content writing",
+      "tagline": "Say it clearly, then cut it by half",
+      "summary": "You research, write and edit pieces for real readers. You finish with published work under your own name.",
+      "goodFit": "It suits you if you read a lot and like finding the right words.",
+      "skills": [
+        "Research",
+        "Clear sentences",
+        "Structure",
+        "Editing",
+        "Writing for search"
+      ],
+      "tools": [
+        "Google Docs",
+        "Grammarly",
+        "Hemingway App",
+        "Notion"
+      ],
+      "projects": [
+        {
+          "title": "Rewrite a notice",
+          "brief": "Take a confusing public notice and rewrite it so a new student understands it in one read."
+        },
+        {
+          "title": "Interview someone at work",
+          "brief": "Talk to a person about their job and write a 500-word profile, with their permission."
+        },
+        {
+          "title": "Explain one hard thing",
+          "brief": "Explain a topic from your course to a twelve-year-old in 400 words."
+        },
+        {
+          "title": "The about page",
+          "brief": "Write an about page for a small business or club you know, using facts you checked with them."
+        },
+        {
+          "title": "Edit your own work",
+          "brief": "Cut an earlier piece by a third without losing meaning, and show every edit."
+        },
+        {
+          "title": "Capstone: a small publication",
+          "brief": "Plan, write and edit four connected articles on one local subject and publish them online."
+        }
+      ]
+    }
+  ]
+}

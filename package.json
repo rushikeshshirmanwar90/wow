@@ -1,0 +1,11 @@
+{
+  "name": "wow", "private": true, "type": "module",
+  "workspaces": ["web", "api"],
+  "scripts": {
+    "db": "node scripts/db.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "npm run build -w web",
+    "test": "npm test -w api",
+    "create-admin": "npm run create-admin -w api"
+  }
+}

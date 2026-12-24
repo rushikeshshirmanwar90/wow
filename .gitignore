@@ -1,0 +1,18 @@
+node_modules
+.next
+.vercel
+.env
+.env.*
+!.env.example
+.data
+.mongodb
+dist
+*.log
+.DS_Store
+*.tsbuildinfo
+# Local tools and the first static version, not part of the site
+.claude
+/orchestra
+/src
+/content
+/build.mjs

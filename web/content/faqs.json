@@ -1,0 +1,38 @@
+{
+  "faqs": [
+    {
+      "q": "Do I have to pay and how much?",
+      "a": "Yes, you pay a one-time fee to join. The plans are two months for 299 rupees, four months for 599 rupees, and six months for 899 rupees.",
+      "fee": true
+    },
+    {
+      "q": "When do I pay?",
+      "a": "Applying is free and you do not pay until WOW reviews your application and gives you an offer. You pay the fee only after receiving that offer.",
+      "fee": true
+    },
+    {
+      "q": "Is it work from home?",
+      "a": "Yes, the entire programme is fully online and you work from home."
+    },
+    {
+      "q": "Do I need experience?",
+      "a": "No, you do not need any prior experience to apply for the programme."
+    },
+    {
+      "q": "Will I get a certificate?",
+      "a": "Yes, once you have completed the project work. It is not given just for applying."
+    },
+    {
+      "q": "Will my college accept it?",
+      "a": "Rules differ for every college, so ask yours before you apply."
+    },
+    {
+      "q": "Does it guarantee a job?",
+      "a": "No, the programme does not guarantee a job or any placement."
+    },
+    {
+      "q": "What do I do each week?",
+      "a": "You work on project briefs at home and join group doubt sessions."
+    }
+  ]
+}

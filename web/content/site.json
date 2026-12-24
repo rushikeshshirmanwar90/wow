@@ -1,0 +1,16 @@
+{
+  "name": "WOW",
+  "legalName": "[Registered company name]",
+  "email": "[email address]",
+  "phone": "[phone number]",
+  "address": "[registered office address]",
+  "applicationEndpoint": "",
+  "policiesAreDraft": true,
+  "nav": [["Domains","/domains/"],["About Us","/about/"],["Contact Us","/contact/"]],
+  "plans": [
+    {"id":"starter","name":"Starter","months":2,"weeks":8,"price":299,"projects":2,"includes":["2 guided projects","Group doubt sessions","Certificate when you complete the work"]},
+    {"id":"builder","name":"Builder","months":4,"weeks":16,"price":599,"projects":4,"includes":["4 guided projects","Group doubt sessions","Written feedback on each project","Portfolio and résumé review","Certificate when you complete the work"]},
+    {"id":"pro","name":"Pro","months":6,"weeks":24,"price":899,"projects":6,"includes":["6 projects, including a capstone","Group doubt sessions","Written feedback on each project","Portfolio and résumé review","LinkedIn profile review","Certificate when you complete the work"]}
+  ],
+  "steps": [["Apply","Choose a domain and a duration, and tell us about yourself."],["Get reviewed","We read your application and reply by email."],["Accept your place","Read your offer in full, then decide."],["Start working","Get your first project brief and work from home."]]
+}

@@ -1,0 +1,33 @@
+{
+  "about": {
+    "title": "Internships for students who cannot relocate",
+    "intro": "Many students need internship experience but cannot move cities for it. WOW runs project-based internships they can do from home.",
+    "sections": [
+      {
+        "heading": "Why we started",
+        "body": "Good practice should not depend on which city you live in or whether you can pay rent somewhere new. We built a programme that needs only a laptop, an internet connection and steady effort."
+      },
+      {
+        "heading": "How the work is structured",
+        "body": "You work through project briefs in order, about four weeks each. You bring doubts to group sessions. On the 4 and 6 month plans you also get written feedback on each project."
+      },
+      {
+        "heading": "Why we charge a fee",
+        "body": "The fee pays for running the programme. It is a one-time amount, you see it before you apply, and you pay only after we offer you a place."
+      },
+      {
+        "heading": "What we do not promise",
+        "body": "We do not promise a job. We do not issue a certificate unless the work is finished. Some colleges do not accept paid internships, so ask yours first."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact us",
+    "intro": "Ask us about a domain, a duration or your application.",
+    "beforeYouWrite": [
+      "Tell us your name and the domain you are asking about.",
+      "If you have applied, include your reference.",
+      "Ask one clear question, so we can answer it properly."
+    ]
+  }
+}
