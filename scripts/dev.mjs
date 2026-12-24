@@ -6,4 +6,4 @@ const go = (cmd, args, cwd = R) => { const k = spawn(cmd, args, { cwd, stdio: 'i
 let stopping = false; function stop() { if (stopping) return; stopping = true; kids.forEach((k) => k.kill('SIGTERM')); }
 process.on('SIGINT', stop); process.on('SIGTERM', stop);
 if (!(await up(27017))) { go('node', ['scripts/db.mjs']); for (let i = 0; i < 60 && !(await up(27017)); i++) await new Promise((r) => setTimeout(r, 250)); }
-go('npm', ['run', 'dev', '-w', 'api']); go('npm', ['run', 'dev', '-w', 'web']);
+go('npm', ['run', 'dev', '-w', './api']); go('npm', ['run', 'dev', '-w', 'web']);
