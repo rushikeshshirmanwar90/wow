@@ -108,3 +108,4 @@ ul, ol { list-style: none; } fieldset { border: 0; min-width: 0; } a { color: in
 @media (max-width: 720px) { .admin-main .table { min-width: 720px; } }
 .table-wrap { position: relative; }
 .legend { margin-bottom: 8px; }
+.panel-end { border-top: 1px solid var(--line); padding-top: 22px; } .btn-delete { color: var(--brick); }

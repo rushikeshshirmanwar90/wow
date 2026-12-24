@@ -78,6 +78,12 @@ export function adminRoutes({ limits = true, secure = false, store } = {}) {
     if (!updated) throw new HttpError(409, 'This application was just changed by someone else. Reload and try again.');
     res.json(await view(updated));
   });
+  r.delete('/applications/:id', async (req, res) => {
+    const a = await load(req.params.id);
+    await Certificate.deleteOne({ application: a._id }); // first, so a certificate never outlives its application
+    await a.deleteOne();
+    res.json({ ok: true });
+  });
   r.post('/applications/:id/certificate', async (req, res) => {
     const a = await load(req.params.id);
     if (a.status !== 'completed') throw new HttpError(409, 'Certificates can only be issued for completed work.');

@@ -7,7 +7,7 @@ export type AdminApplication = AdminRow & { phone: string; why: string; note: st
 export class ApiError extends Error { constructor(public status: number, message: string, public fields: Record<string, string> = {}) { super(message); } }
 
 /** Browser-side call to the WOW API. Throws ApiError with a message that is safe to show. */
-export async function api<T>(path: string, options: { method?: 'GET' | 'POST' | 'PATCH'; body?: unknown } = {}): Promise<T> {
+export async function api<T>(path: string, options: { method?: 'GET' | 'POST' | 'PATCH' | 'DELETE'; body?: unknown } = {}): Promise<T> {
   let res: Response;
   try {
     res = await fetch(`/api${path}`, { method: options.method ?? 'GET', headers: options.body === undefined ? undefined : { 'Content-Type': 'application/json' }, body: options.body === undefined ? undefined : JSON.stringify(options.body), cache: 'no-store' });

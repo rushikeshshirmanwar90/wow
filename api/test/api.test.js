@@ -5,7 +5,7 @@ const call = async (m, p, body, h = {}) => { const r = await fetch(base + p, { m
 const form = { name: 'Asha Rao', email: 'asha@example.test', phone: '9876543210', college: 'Test College', domain: 'web-development', plan: 'starter', feeUnderstood: true, privacy: true };
 before(async () => { await mongoose.connect(`mongodb://127.0.0.1:27017/wow_test_${process.pid}`, { serverSelectionTimeoutMS: 4000 }); await Promise.all([Admin.init(), Session.init(), Application.init(), Certificate.init()]); await Admin.create({ email, passwordHash: await hashPassword(password) }); server = createApp({ limits: false }).listen(0); await new Promise((r) => server.once('listening', r)); base = `http://127.0.0.1:${server.address().port}/api`; });
 after(async () => { await mongoose.connection.dropDatabase(); await mongoose.disconnect(); server.close(); });
-test('admin data needs sign-in', async () => { for (const [m, p] of [['GET', '/admin/me'], ['GET', '/admin/applications'], ['GET', '/admin/applications.csv'], ['PATCH', '/admin/applications/64b64b64b64b64b64b64b64b'], ['POST', '/admin/applications/64b64b64b64b64b64b64b64b/certificate']]) assert.equal((await call(m, p)).s, 401, p); });
+test('admin data needs sign-in', async () => { for (const [m, p] of [['GET', '/admin/me'], ['GET', '/admin/applications'], ['GET', '/admin/applications.csv'], ['PATCH', '/admin/applications/64b64b64b64b64b64b64b64b'], ['DELETE', '/admin/applications/64b64b64b64b64b64b64b64b'], ['POST', '/admin/applications/64b64b64b64b64b64b64b64b/certificate']]) assert.equal((await call(m, p)).s, 401, p); });
 test('other origins are blocked', async () => assert.equal((await call('POST', '/applications', form, { origin: 'https://evil.test' })).s, 403));
 test('bad login gives one message', async () => { const a = await call('POST', '/admin/login', { email, password: 'wrong' }), b = await call('POST', '/admin/login', { email: 'no@example.test', password: 'wrong' }); assert.equal(a.s, 401); assert.deepEqual(a.j, b.j); });
 test('two identical applications at once: one is saved', async () => { const f = { ...form, email: 'twin@example.test' }; const r = await Promise.all([1, 2, 3].map(() => call('POST', '/applications', f))); assert.deepEqual(r.map((x) => x.s).sort(), [201, 409, 409]); await Application.deleteMany({ email: f.email }); });
@@ -27,4 +27,18 @@ test('whole journey', async () => {
   const v = await call('GET', `/certificates/${c.j.certificateId}`); assert.equal(v.j.name, 'Asha Rao'); assert.equal(v.j.email, undefined); assert.equal((await look()).j.certificateId, c.j.certificateId);
   assert.match((await call('GET', '/admin/applications.csv')).j, /asha@example.test/);
   await call('POST', '/admin/logout'); assert.equal((await call('GET', '/admin/me')).s, 401);
+});
+test('deleting an application also removes its certificate', async () => {
+  const signIn = await call('POST', '/admin/login', { email, password }); cookie = signIn.h.get('set-cookie').split(';')[0];
+  const f = { ...form, email: 'remove@example.test' }; await call('POST', '/applications', f);
+  const { id } = (await call('GET', '/admin/applications?q=remove@example.test')).j.items[0];
+  for (const status of ['offered', 'active', 'completed']) assert.equal((await call('PATCH', `/admin/applications/${id}`, { status })).s, 200);
+  const { certificateId } = (await call('POST', `/admin/applications/${id}/certificate`)).j;
+  assert.equal((await call('GET', `/certificates/${certificateId}`)).s, 200);
+  assert.equal((await call('DELETE', `/admin/applications/${id}`, undefined, { origin: 'https://evil.test' })).s, 403);
+  assert.equal((await call('DELETE', `/admin/applications/${id}`)).s, 200);
+  assert.equal((await call('GET', `/certificates/${certificateId}`)).s, 404);
+  assert.equal((await call('GET', `/admin/applications/${id}`)).s, 404);
+  assert.equal((await call('DELETE', `/admin/applications/${id}`)).s, 404);
+  cookie = '';
 });
