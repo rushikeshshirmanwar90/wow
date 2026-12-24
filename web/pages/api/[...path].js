@@ -18,13 +18,23 @@ function connect() {
   return connecting;
 }
 
+/** A short cause for /api/health. Never includes the connection string or MongoDB's own message. */
+function databaseProblem(e) {
+  if (!MONGODB_URI) return 'not_configured';
+  if (!/^mongodb(\+srv)?:\/\//.test(MONGODB_URI) || e.name === 'MongoParseError') return 'invalid_connection_string';
+  if (e.code === 18 || e.code === 8000 || /auth/i.test(e.message)) return 'login_refused';
+  if (/ENOTFOUND|querySrv/.test(e.message)) return 'address_not_found';
+  return 'unreachable';
+}
+
 export default async function handler(req, res) {
   try {
     if (!MONGODB_URI) throw new Error('MONGODB_URI is not set.');
     await connect();
   } catch (e) {
-    console.error('Database unavailable:', e.message);
-    res.status(503).json({ error: 'This service is not available right now. Please try again later.' });
+    const reason = databaseProblem(e);
+    console.error('Database unavailable:', reason, e.name);
+    res.status(503).json({ error: 'This service is not available right now. Please try again later.', ...(req.url.startsWith('/api/health') && { reason }) });
     return;
   }
   // Next adds its own helpers to these objects; Express must use its own.
