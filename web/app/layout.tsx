@@ -7,7 +7,7 @@ const serif = Newsreader({ subsets: ['latin'], variable: '--font-serif', axes: [
 const sans = Instrument_Sans({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3100')),
-  title: { default: 'WOW | Work-from-home internships for students', template: '%s | WOW' },
+  title: { default: 'WOW', template: '%s | WOW' },
   description: 'Online, project-based internships for students in India. 2, 4 or 6 months.',
   openGraph: { type: 'website', siteName: 'WOW', locale: 'en_IN' },
 };
